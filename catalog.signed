@@ -1,0 +1,271 @@
+NOSPOILERS-CATALOG-1 MEUCIF2/RVkccHmKpVf04X+Rw6sUZFDXAlwub5LQ2Q03pZJNAiEA8K6lgUI6s+moh/peZbZWcyKaECKy/e3BSDc7X4JCccE=
+# version: 202612171332
+# Titles the app offers for one-tap protection.
+# Each entry starts with [id] and has:
+#   name:   what the app shows (Hebrew where the Hebrew title is known)
+#   kind:   סרט / סדרה / ריאליטי / ספורט (sports have no date and are always offered)
+#   date:   release or premiere, YYYY-MM-DD, or just YYYY when only the year is known
+#   ends:   optional, last new episode for weekly series
+#   episodes: optional, air dates of new episodes (US dates), for protecting only the days after each one
+#   airs:   optional, weekdays a show airs on between date and ends (sun, mon, tue, wed, thu, fri, sat)
+#   window: optional, days each episode stays protected from its air date (default 3; Israeli shows air
+#           here in the evening, so 2 covers that night and the next day)
+#   about:  optional, a short line shown for entries without a date
+#   titles: the title in its forms, comma separated
+#   names:  characters, places and people that give the story away, comma separated
+# Leave out common words that would cover unrelated posts (Thor in Hebrew is "תור", a queue;
+# "The Thing", "Storm", "Wednesday", "Eleven"; in Hebrew also שרק = "that only", וקנה = "and bought";
+# "מכבי" alone is also a health fund, "הצהובים" and "הירוקים" are colours).
+# Dates checked December 2026.
+
+# ---- Israeli reality ----
+
+[survivor-2026]
+name: הישרדות 2026
+kind: ריאליטי
+date: 2026-10-24
+# Finale date not announced; ends leaves a margin after the expected last week.
+ends: 2027-01-06
+airs: sat, mon, wed
+window: 2
+titles: הישרדות, הישרדות 2026, הישרדות קרמואן, Survivor Israel
+names: שי חי, סטפן לגר, שחר סאול, חיה אפוליאון, אור פלח, אבי שושן, עמנואל הורי, רוני זולר, ליאור דיין, לרה גרינסס, עומר טל, שילה דורפמן, שמעון וקנין, שלו לביא, לינור סביניק, ליר עוז, עדן פלח, טל צידון, גל תמם, גיא זו-ארץ, השורד האחרון, השורדת האחרונה, מועצת השבט, מועצת שבט, טאלה
+
+[next-star-2027]
+name: הכוכב הבא לאירוויזיון 2027
+kind: ריאליטי
+date: 2026-11-15
+# Airs on changing days; the finale is expected around late January.
+ends: 2027-02-10
+window: 2
+titles: הכוכב הבא, הכוכב הבא לאירוויזיון, The Next Star, הכוכב הבא של ישראל
+names: יהלי מוזר, עדן בר, דורין עטון, עילאי אלמקייס, יעל אלבו, איתי קר, קמא קמילה, קמילה טרגולוב, רון קטן, משי קלינשטיין, עדאל קורשוב, רועי בנימין, ליאל מליחי, ספיר אבזיס, רועי מכלוף, ענבר יוחננוף, עילאי אלחלואני, יעל אלעני, רוי מצליח, כרקוקלי, אמבר רוטשילד, אופק נוה, נתן אקרמן, ליאן הררי, מאי ספדיה, בר ארגמן, אברהם חתומה, פולינה טרכוב, יוסף שרף, אנאל ולנזי, שירן אסתר יצחק, נועה סיניגליה, נועה סינגיליה, אמילי מדואל, ים רפאלי, נועה שחר, אוהד דורי, אביטל גליל, אלכס חורי, אוריה פטיטו, אמילי ליליאן, רפאל אדר, שהם דיין, שירה טבה, חיים סובר, טליה סול אזרזר, ירדן מתנה, נהוראי תורג'מן, יונה קרייף, דוד עזריה, אורגד לוי, איה אסף, בן יקותיאל, דולב חן, בתאל לדאני, הרים את המסך, הרימה את המסך, הרימו את המסך, אסי עזר, רותם סלע, אסף אמדורסקי, קרן פלס, שירי מימון, אושר כהן, איתי לוי
+
+[big-brother-17]
+name: האח הגדול - העונה הבאה
+kind: ריאליטי
+date: 2027
+titles: האח הגדול, Big Brother Israel, HaAh HaGadol, האח הגדול VIP
+names: הודח מהבית, הודחה מהבית, ערב הדחה
+
+# ---- Sports: results, games and players ----
+
+[maccabi-tlv]
+name: מכבי תל אביב
+kind: ספורט
+about: כדורגל וכדורסל · תוצאות ומשחקים
+titles: מכבי תל אביב, מכבי ת"א, Maccabi Tel Aviv, Maccabi Tel-Aviv, Maccabi TLV, Maccabi Playtika, מכבי פלייטיקה
+
+[hapoel-tlv]
+name: הפועל תל אביב
+kind: ספורט
+about: כדורגל וכדורסל · תוצאות ומשחקים
+titles: הפועל תל אביב, הפועל ת"א, Hapoel Tel Aviv, Hapoel Tel-Aviv
+
+[maccabi-haifa]
+name: מכבי חיפה
+kind: ספורט
+about: כדורגל · תוצאות ומשחקים
+titles: מכבי חיפה, Maccabi Haifa
+
+[hapoel-beer-sheva]
+name: הפועל באר שבע
+kind: ספורט
+about: כדורגל · תוצאות ומשחקים
+titles: הפועל באר שבע, הפועל ב"ש, Hapoel Beer Sheva, Hapoel Be'er Sheva
+
+[beitar]
+name: בית"ר ירושלים
+kind: ספורט
+about: כדורגל · תוצאות ומשחקים
+titles: בית"ר ירושלים, ביתר ירושלים, בית"ר, Beitar Jerusalem, Beitar
+
+[israel-national]
+name: נבחרת ישראל
+kind: ספורט
+about: כדורגל וכדורסל
+titles: נבחרת ישראל, הנבחרת הלאומית, Israel national team
+
+[ligat-haal]
+name: ליגת העל בכדורגל
+kind: ספורט
+about: כל המשחקים והקבוצות
+titles: ליגת העל, ליגת ווינר, Ligat HaAl, Israeli Premier League
+names: מכבי תל אביב, מכבי ת"א, מכבי חיפה, הפועל באר שבע, בית"ר ירושלים, הפועל תל אביב, הפועל חיפה, מכבי נתניה, בני סכנין, הפועל ירושלים, מ.ס. אשדוד, הפועל פתח תקווה, עירוני קריית שמונה, הפועל קריית שמונה, מכבי בני ריינה, עירוני טבריה, הפועל חדרה
+
+[euroleague]
+name: יורוליג
+kind: ספורט
+about: כדורסל · כולל הפיינל פור
+titles: יורוליג, היורוליג, Euroleague, פיינל פור, Final Four
+
+[nba-israelis]
+name: NBA והישראלים
+kind: ספורט
+about: דני אבדיה, דני וולף, בן שרף
+titles: NBA, אן בי איי, אנ.בי.איי
+names: דני אבדיה, Deni Avdija, Avdija, אבדיה, Trail Blazers, פורטלנד, Portland, דני וולף, Danny Wolf, בן שרף, Ben Saraf, Brooklyn Nets, ברוקלין נטס, Emanuel Sharp, עמנואל שארפ
+
+[champions-league]
+name: ליגת האלופות
+kind: ספורט
+about: כדורגל אירופי
+titles: ליגת האלופות, Champions League, UCL, צ'מפיונס ליג
+
+[premier-league]
+name: הפרמייר ליג
+kind: ספורט
+about: הליגה האנגלית והקבוצות הגדולות
+titles: הפרמייר ליג, פרמייר ליג, Premier League, הליגה האנגלית, EPL
+names: מנצ'סטר יונייטד, Manchester United, Man United, Man Utd, מנצ'סטר סיטי, Manchester City, Man City, ליברפול, Liverpool, ארסנל, Arsenal, צ'לסי, Chelsea, טוטנהאם, Tottenham
+
+[la-liga]
+name: הליגה הספרדית
+kind: ספורט
+about: ריאל מדריד, ברצלונה והקלאסיקו
+titles: הליגה הספרדית, La Liga, אל קלאסיקו, הקלאסיקו, El Clasico
+names: ריאל מדריד, Real Madrid, ברצלונה, Barcelona, FC Barcelona, Barça, בארסה
+
+# ---- Films and series ----
+
+[avengers-doomsday]
+name: הנוקמים: יום הדין
+kind: סרט
+date: 2026-12-18
+titles: Avengers: Doomsday, Avengers Doomsday, Avengers, הנוקמים, הנוקמים יום הדין, MCU
+names: Doctor Doom, Dr Doom, Victor von Doom, דוקטור דום, ויקטור פון דום, Robert Downey, RDJ, רוברט דאוני, Steve Rogers, סטיב רוג'רס, Chris Evans, כריס אוונס, Captain America, קפטן אמריקה, Sam Wilson, Thor, Chris Hemsworth, כריס המסוורת', Loki, לוקי, Bucky Barnes, Winter Soldier, באקי, Ant-Man, Scott Lang, אנטמן, איש הנמלה, Fantastic Four, ארבעת המופלאים, Mister Fantastic, Reed Richards, Invisible Woman, Sue Storm, Human Torch, Johnny Storm, Ben Grimm, Professor X, Charles Xavier, פרופסור אקס, Magneto, מגנטו, Cyclops, סייקלופס, Mystique, מיסטיק, Nightcrawler, Gambit, X-Men, אקס מן, Yelena Belova, Yelena, ילנה, Red Guardian, US Agent, Sentry, Thunderbolts, Shuri, שורי, Black Panther, הפנתר השחור, Namor, נאמור, Shang-Chi, שאנג צ'י, Peggy Carter, פגי קרטר
+
+[dune-part-three]
+name: חולית: חלק שלישי
+kind: סרט
+date: 2026-12-18
+titles: Dune: Part Three, Dune Part Three, Dune 3, Dune, Dune Messiah, חולית, חולית 3, משיח חולית
+names: Paul Atreides, Atreides, פול אטריידס, אטריידס, Muad'Dib, מואדיב, Chani, צ'אני, Alia Atreides, Stilgar, סטילגר, Gurney Halleck, Duncan Idaho, Hayt, Scytale, Lady Jessica, Irulan, Ghanima, Leto II, Arrakis, אראקיס, Fremen, פרמן, Timothée Chalamet, Chalamet, שאלמה, Zendaya, זנדאיה, Villeneuve, וילנב
+
+[harry-potter-hbo]
+name: הארי פוטר (הסדרה של HBO)
+kind: סדרה
+date: 2026-12-25
+ends: 2027-02-07
+episodes: 2026-12-25, 2027-01-03, 2027-01-10, 2027-01-17, 2027-01-24, 2027-01-31, 2027-02-07
+titles: Harry Potter, הארי פוטר, Philosopher's Stone, Sorcerer's Stone, אבן החכמים
+names: Hogwarts, הוגוורטס, Dumbledore, דמבלדור, Voldemort, וולדמורט, Snape, סנייפ, Hermione, הרמיוני, Ron Weasley, רון ויזלי, Weasley, ויזלי, Hagrid, האגריד, Quirrell, קווירל, Malfoy, מאלפוי, Draco, דראקו, Gryffindor, גריפינדור, Slytherin, סלית'רין, Muggle, מוגל
+
+[hunger-games-reaping]
+name: משחקי הרעב: הסרט החדש
+kind: סרט
+date: 2026-11-20
+titles: Sunrise on the Reaping, Hunger Games, משחקי הרעב
+names: Haymitch, היימיטש, Maysilee, Lenore Dove, President Snow, הנשיא סנואו, Plutarch, פלוטארך, Effie Trinket, Beetee, Panem, פאנם, District 12, מחוז 12
+
+[jumanji-open-world]
+name: ג'ומנג'י: Open World
+kind: סרט
+date: 2026-12-25
+titles: Jumanji, ג'ומנג'י, Jumanji: Open World
+names:
+
+[ginny-georgia-4]
+name: ג'יני וג'ורג'יה - עונה 4
+kind: סדרה
+date: 2027-01-21
+titles: Ginny & Georgia, Ginny and Georgia, ג'יני וג'ורג'יה, ג'יני ג'ורג'יה
+names: Georgia Miller, Ginny Miller, Wellsbury
+
+[star-wars-starfighter]
+name: מלחמת הכוכבים: Starfighter
+kind: סרט
+date: 2027-05-28
+titles: Starfighter, Star Wars, מלחמת הכוכבים, סטאר וורס
+names: Jedi, ג'דיי, Sith, סית'
+
+[spider-verse-3]
+name: ספיידרמן: Beyond the Spider-Verse
+kind: סרט
+date: 2027-06-18
+titles: Beyond the Spider-Verse, Spider-Verse, ספיידרוורס
+names: Miles Morales, מיילס מוראלס, Gwen Stacy, Spider-Gwen, Miguel O'Hara, Spider-Punk
+
+[shrek-5]
+name: שרק 5
+kind: סרט
+date: 2027-06-30
+titles: Shrek 5, Shrek, שרק 5
+names: Lord Farquaad, Puss in Boots, החתול במגפיים
+
+[man-of-tomorrow]
+name: סופרמן: Man of Tomorrow
+kind: סרט
+date: 2027-07-09
+titles: Man of Tomorrow, Superman, סופרמן
+names: Lex Luthor, לקס לותר, Brainiac, בריינאק, Clark Kent, קלארק קנט, Lois Lane, לויס ליין, David Corenswet
+
+[the-batman-2]
+name: באטמן: חלק שני
+kind: סרט
+date: 2027-10-01
+titles: The Batman Part II, The Batman 2, The Batman, Batman, באטמן
+names: Bruce Wayne, ברוס וויין, Gotham, גותהאם, Robert Pattinson, רוברט פטינסון
+
+[hunt-for-gollum]
+name: שר הטבעות: The Hunt for Gollum
+kind: סרט
+date: 2027-12-17
+titles: The Hunt for Gollum, Hunt for Gollum, Lord of the Rings, LOTR, שר הטבעות
+names: Gollum, גולום, Smeagol, סמיאגול, Aragorn, אראגורן, Gandalf, גנדלף, Frodo, פרודו, Sauron, סאורון, Mordor, מורדור, Andy Serkis
+
+[avengers-secret-wars]
+name: הנוקמים: מלחמות סודיות
+kind: סרט
+date: 2027-12-17
+titles: Avengers: Secret Wars, Secret Wars, Avengers, הנוקמים, MCU
+names: Doctor Doom, דוקטור דום, Steve Rogers, Captain America, קפטן אמריקה, Spider-Man, ספיידרמן, Multiverse, מולטיוורס
+
+[wednesday-3]
+name: וונסדיי - עונה 3
+kind: סדרה
+date: 2027
+titles: Wednesday Addams, וונסדיי, ונסדיי, וונזדיי, Addams, אדמס
+names: Nevermore, נברמור, Enid Sinclair, אניד, Jenna Ortega, ג'נה אורטגה
+
+[last-of-us-3]
+name: The Last of Us - עונה 3
+kind: סדרה
+date: 2027
+titles: The Last of Us, TLOU, האחרונים מבינינו
+names: Ellie Williams, Abby Anderson, Joel Miller, Bella Ramsey, בלה רמזי, Kaitlyn Dever
+
+[house-of-the-dragon]
+name: בית הדרקון
+kind: סדרה
+date:
+titles: House of the Dragon, בית הדרקון, HOTD
+names: Targaryen, טארגאריין, Rhaenyra, ריינירה, Daemon Targaryen, Alicent, אליסנט, Aemond, Westeros, ווסטרוס, Dragonstone
+
+[game-of-thrones]
+name: משחקי הכס
+kind: סדרה
+date:
+titles: Game of Thrones, משחקי הכס, A Knight of the Seven Kingdoms
+names: Jon Snow, ג'ון סנואו, Daenerys, דאינריז, Tyrion, טיריון, Cersei, סרסיי, Arya Stark, אריה סטארק, Lannister, לאניסטר, Westeros, ווסטרוס, Night King
+
+[stranger-things]
+name: דברים מוזרים
+kind: סדרה
+date:
+titles: Stranger Things, דברים מוזרים
+names: Vecna, Hawkins, הוקינס, Demogorgon, Mind Flayer, Steve Harrington, Millie Bobby Brown
+
+[squid-game]
+name: משחק הדיונון
+kind: סדרה
+date:
+titles: Squid Game, משחק הדיונון
+names: Gi-hun, Seong Gi-hun, Front Man, Player 456, שחקן 456
+
+[one-piece]
+name: וואן פיס
+kind: סדרה
+date:
+titles: One Piece, וואן פיס
+names: Luffy, לופי, Roronoa Zoro, Straw Hat, Gear 5, Nami, Sanji
